@@ -5,7 +5,7 @@ import random
 def generate():
     with open("./million.txt", mode="w+", encoding="utf-8") as file_2:
         million = []
-        for i in range(1_000_001):
+        for i in range(1_000):
             r = random.randint(0, 100)
             million.append(str(r))
         file_2.write(",".join(million))
